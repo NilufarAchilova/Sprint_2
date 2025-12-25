@@ -1,6 +1,6 @@
 package model;
 
-public class Meat extends Food implements Discountable {
+public class Meat extends Food {
 
     public Meat(int amount, double price) {
 
